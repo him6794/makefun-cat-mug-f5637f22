@@ -164,6 +164,9 @@ for (const [wx, wy] of [[310, 480], [315, 495], [312, 510], [450, 480], [445, 49
 // Head stripes: the classic tabby "M".
 for (const hx of [340, 365, 395, 420]) line(hx, 330, hx + 6, 375, 7, 180, 95, 40);
 
+// A white label on the mug body so it reads as a proper mug, not a barrel.
+fillRect(770, 770, 880, 830, 245, 240, 230);
+line(770, 800, 880, 800, 4, 200, 48, 48);
 // A "?" drawn in the air by a thought bubble: the cat has no idea what happened.
 circle(200, 180, 46, 250, 250, 250);
 circle(172, 244, 16, 250, 250, 250);
